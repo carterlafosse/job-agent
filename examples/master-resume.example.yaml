@@ -1,0 +1,45 @@
+# Copy to data/master-resume.yaml and fill in your real details.
+# Rules: bullet IDs are unique and never renumbered. Copy bullets word for word.
+
+name: John Doe
+contact:
+  email: john@example.com
+  phone: "555-555-5555"
+  linkedin: linkedin.com/in/janedoe
+  github: github.com/janedoe
+
+summary: "Optional 1–2 sentence summary."
+
+experience:
+  - id: exp-support-analyst
+    title: IT Support Analyst
+    org: Example Corp
+    location: Toronto, ON
+    start: 2024-05
+    end: present
+    bullets:
+      - id: exp-support-analyst-1
+        text: "Resolved hardware and software tickets for a team of staff."
+        tags: [it-support, troubleshooting]
+      - id: exp-support-analyst-2
+        text: "Wrote setup guides for new hires."
+        tags: [documentation, training]
+
+projects:
+  - id: proj-task-app
+    name: Task App
+    stack: [Python, Flask, PostgreSQL]
+    url: github.com/janedoe/task-app
+    bullets:
+      - id: proj-task-app-1
+        text: "Built a REST API for creating and tracking tasks."
+        tags: [backend, python, sql]
+
+education:
+  - school: Example University
+    credential: BSc Computer Science
+    year: 2026
+
+skills: [Python, SQL, JavaScript, React]
+certifications: ["Example Certification"]
+languages: [English]
